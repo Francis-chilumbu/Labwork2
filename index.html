@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Cart App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛒 Product Cart</h1>
+            <div class="cart-summary">
+                <span id="cart-total">Cart Total: $0.00</span>
+                <button id="clear-cart">Clear Cart</button>
+            </div>
+        </header>
+
+        <!-- Users Section -->
+        <section id="users-section">
+            <h2>👥 Users</h2>
+            <div id="loading-message">Loading users...</div>
+            <div id="error-message" class="hidden"></div>
+            <div id="users-container" class="users-grid"></div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products-section">
+            <h2>📦 Products</h2>
+            <div id="products-container" class="products-grid"></div>
+        </section>
+
+        <!-- Cart Section -->
+        <section id="cart-section">
+            <h2>🛍️ Your Cart</h2>
+            <div id="cart-container">
+                <div id="cart-items"></div>
+                <div class="cart-total-large">
+                    <strong>Total: <span id="cart-total-large">$0.00</span></strong>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
